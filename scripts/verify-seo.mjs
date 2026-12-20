@@ -14,7 +14,39 @@ const graphs = [
 ].map((match) => JSON.parse(match[1]))
 assert(graphs.some((graph) => graph['@graph']?.some((node) => node['@type'] === 'WebApplication')))
 assert(!graphs.some((graph) => JSON.stringify(graph).includes('aggregateRating')))
-assert.match(read('robots.txt'), /Sitemap: https:\/\/ironnest\.stevenacz\.com\/sitemap\.xml/)
+assert(html.includes('<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt"'))
+const llms = read('llms.txt')
+assert.match(llms, /^# Iron Nest Calculator\n\n> .*unofficial/i)
+assert(llms.includes('English and Spanish'))
+assert(llms.includes('](https://ironnest.stevenacz.com/)'))
+assert(llms.includes('](https://github.com/StevenACZ/iron-nest-calculator)'))
+
+const robots = read('robots.txt').replaceAll('\r\n', '\n')
+assert.match(robots, /^Sitemap: https:\/\/ironnest\.stevenacz\.com\/sitemap\.xml$/m)
+const groups = robots
+  .trim()
+  .toLowerCase()
+  .split(/\n\s*\n/)
+for (const bot of [
+  '*',
+  'OAI-SearchBot',
+  'GPTBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'anthropic-ai',
+  'PerplexityBot',
+  'Google-Extended',
+  'CCBot',
+  'Bingbot',
+]) {
+  const group = groups.find((g) => g.startsWith(`user-agent: ${bot.toLowerCase()}\n`))
+  assert(group, `Missing robots group for ${bot}`)
+  assert.match(group, /^allow: \/$/m)
+  assert.match(group, /^disallow: \/cdn-cgi\/$/m)
+}
+
+const indexNowKey = '23ac356eeea066501e1f2f20fe89878c'
+assert.equal(read(`${indexNowKey}.txt`).trim(), indexNowKey)
 assert.match(read('sitemap.xml'), /<loc>https:\/\/ironnest\.stevenacz\.com\/<\/loc>/)
 const image = readFileSync(new URL('og.png', root))
 assert.equal(image.readUInt32BE(16), 1200)

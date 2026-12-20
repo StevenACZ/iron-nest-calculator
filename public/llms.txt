@@ -1,0 +1,22 @@
+# Iron Nest Calculator
+
+> A free, unofficial companion for players of IRON NEST: Heavy Turret Simulator. The calculator uses the video game's rules and is available in English and Spanish.
+
+Players can organize in-game shot cards for both guns, review previous volleys and use keyboard shortcuts. The language switch changes the interface on the same page.
+
+No account is required. Match history and preferences stay in the current browser. The calculator works offline after the page loads.
+
+This fan project is independent of the game developers. Its source code is available under the MIT license.
+
+## Calculator
+
+- [Open the calculator](https://ironnest.stevenacz.com/)
+- [Instructions, keyboard shortcuts and FAQ](https://ironnest.stevenacz.com/#about)
+
+## Source
+
+- [Source code and documentation](https://github.com/StevenACZ/iron-nest-calculator)
+
+## Optional
+
+- [IRON NEST: Heavy Turret Simulator on Steam](https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/)

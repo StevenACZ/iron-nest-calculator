@@ -1,4 +1,41 @@
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: anthropic-ai
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: CCBot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /cdn-cgi/
 
 Sitemap: https://ironnest.stevenacz.com/sitemap.xml
