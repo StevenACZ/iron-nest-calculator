@@ -360,4 +360,18 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 460px) {
+  .header-links {
+    left: 0;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 380px) {
+  .lang-btn {
+    padding-inline: 0.3rem;
+    letter-spacing: 0;
+  }
+}
 </style>

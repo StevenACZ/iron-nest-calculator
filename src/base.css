@@ -178,6 +178,12 @@ input {
   animation: shake 0.35s ease;
 }
 
+@media (scripting: enabled) {
+  #app {
+    min-height: 100vh;
+  }
+}
+
 .site-about {
   max-width: 640px;
   margin: 0 auto;
