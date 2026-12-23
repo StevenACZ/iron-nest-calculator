@@ -1,4 +1,5 @@
 import { computed, ref } from 'vue'
+import { about } from '../content/about.ts'
 
 export type Lang = 'es' | 'en'
 
@@ -6,6 +7,7 @@ const STORAGE_KEY = 'ironnest.lang'
 
 const messages = {
   es: {
+    pageTitle: 'Calculadora balística de Iron Nest: herramienta no oficial',
     tagline: 'Referencia de campo · No oficial',
     subtitle: 'Calculadora Balística',
     azimuth: 'Azimut hacia objetivo',
@@ -45,6 +47,7 @@ const messages = {
     langLabel: 'English',
   },
   en: {
+    pageTitle: 'Iron Nest Ballistic Calculator: Unofficial Fire Control Tool',
     tagline: 'Field reference · Unofficial',
     subtitle: 'Ballistic Calculator',
     azimuth: 'Azimuth to target',
@@ -87,18 +90,29 @@ const messages = {
 
 export type MessageKey = keyof (typeof messages)['es']
 
-function initialLang(): Lang {
-  const saved = localStorage.getItem(STORAGE_KEY)
-  if (saved === 'es' || saved === 'en') return saved
-  return navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en'
+export const LANG_PATHS: Record<Lang, string> = { en: '/', es: '/es/' }
+
+export const lang = ref<Lang>(document.documentElement.lang === 'es' ? 'es' : 'en')
+
+function showLang(next: Lang): void {
+  lang.value = next
+  document.documentElement.lang = next
+  document.title = messages[next].pageTitle
+  document.getElementById('about')!.innerHTML = about[next]
+  history.replaceState(
+    history.state,
+    '',
+    LANG_PATHS[next] + window.location.search + window.location.hash,
+  )
 }
 
-export const lang = ref<Lang>(initialLang())
+export function restoreLang(): void {
+  if (lang.value === 'en' && localStorage.getItem(STORAGE_KEY) === 'es') showLang('es')
+}
 
 export function toggleLang(): void {
-  lang.value = lang.value === 'es' ? 'en' : 'es'
+  showLang(lang.value === 'es' ? 'en' : 'es')
   localStorage.setItem(STORAGE_KEY, lang.value)
-  document.documentElement.lang = lang.value
 }
 
 export const t = computed(() => {

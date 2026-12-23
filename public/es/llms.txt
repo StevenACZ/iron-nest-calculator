@@ -1,0 +1,23 @@
+# Calculadora de Iron Nest
+
+> Compañera gratuita y no oficial para quienes juegan IRON NEST: Heavy Turret Simulator. La calculadora usa las reglas del videojuego y está en español y en inglés.
+
+Permite ordenar las tarjetas de disparo de ambos cañones, revisar tandas anteriores y usar atajos de teclado. El español está en `/es/` y el inglés en `/`; el botón de idioma cambia entre ambos y conserva las tarjetas.
+
+No pide cuenta. El historial y las preferencias se quedan en el navegador. La calculadora funciona sin conexión después de cargar la página.
+
+Es un proyecto de fans independiente de los desarrolladores del juego. Su código fuente tiene licencia MIT.
+
+## Calculadora
+
+- [Abrir la calculadora](https://ironnest.stevenacz.com/es/)
+- [Instrucciones, atajos de teclado y preguntas](https://ironnest.stevenacz.com/es/#about)
+- [Versión en inglés](https://ironnest.stevenacz.com/)
+
+## Código
+
+- [Código fuente y documentación](https://github.com/StevenACZ/iron-nest-calculator)
+
+## Opcional
+
+- [IRON NEST: Heavy Turret Simulator en Steam](https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/)

@@ -64,7 +64,7 @@ function fmtDate(iso: string): string {
           </header>
           <div v-for="volley in match.volleys" :key="volley.n" class="volley">
             <div class="volley-head">
-              {{ t('volley') }} {{ volley.n }} — {{ volley.shots.length }}
+              {{ t('volley') }} {{ volley.n }}: {{ volley.shots.length }}
               {{ volley.shots.length === 1 ? t('shot') : t('shots') }}
             </div>
             <div class="volley-shots">

@@ -2,7 +2,7 @@
 
 > A free, unofficial companion for players of IRON NEST: Heavy Turret Simulator. The calculator uses the video game's rules and is available in English and Spanish.
 
-Players can organize in-game shot cards for both guns, review previous volleys and use keyboard shortcuts. The language switch changes the interface on the same page.
+Players can organize in-game shot cards for both guns, review previous volleys and use keyboard shortcuts. English is at `/` and Spanish at `/es/`; the language button switches between them and keeps the shot cards.
 
 No account is required. Match history and preferences stay in the current browser. The calculator works offline after the page loads.
 
@@ -11,6 +11,7 @@ This fan project is independent of the game developers. Its source code is avail
 ## Calculator
 
 - [Open the calculator](https://ironnest.stevenacz.com/)
+- [Open the calculator in Spanish](https://ironnest.stevenacz.com/es/)
 - [Instructions, keyboard shortcuts and FAQ](https://ironnest.stevenacz.com/#about)
 
 ## Source

@@ -1,7 +1,7 @@
 import { createApp } from 'vue'
 import App from './App.vue'
 import './base.css'
-import { lang } from './lib/i18n.ts'
+import { restoreLang } from './lib/i18n.ts'
 
-document.documentElement.lang = lang.value
+restoreLang()
 createApp(App).mount('#app')

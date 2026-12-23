@@ -7,6 +7,7 @@ Static Vue companion for the fictional game IRON NEST: Heavy Turret Simulator. P
 - Preserve storage compatibility and all existing keyboard shortcuts. Tab and Shift+Tab must reach and leave every control; no focus traps outside dialogs.
 - Keep selected states accessible and use semantic buttons with visible focus. Respect reduced motion.
 - Keep the site static and offline after load. No analytics, accounts, external runtime scripts or new map services.
+- `/` is English and `/es/` is Spanish: update both pages, `src/content/`, the sitemap and both `llms.txt` files together. Social images carry the date in their name.
 - Update public metadata and visible copy together. Never invent ratings, reviews or performance claims.
 - Run `bun run format` and `bun run verify` before commits or deployment; verify the public homepage and sitemap afterward.
 - Use Conventional Commits. Do not commit secrets, personal data, caches, build output or local deployment paths.

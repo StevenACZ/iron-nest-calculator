@@ -21,7 +21,10 @@ bun run preview   # serve the production build
 - `src/components/`: calculator, shot cards, history and SVG instruments.
 - `src/lib/ballistics.ts`: the fictional game's calculation rules.
 - `src/lib/store.ts`: browser-local matches and volleys.
-- `src/lib/i18n.ts`: English and Spanish interface copy.
+- `src/lib/i18n.ts`: English and Spanish interface copy, and the switch between `/` and `/es/`.
+- `index.html`, `es/index.html`: head, metadata and structured data of each language.
+- `src/content/about.ts`: visible guide and FAQ of each language, added at build time.
+- `404.html`: page for addresses that do not exist.
 - `scripts/verify-seo.mjs`: generated metadata, sitemap and asset checks.
 
 `bun.lock` is the only dependency lockfile. Run `bun run format` and `bun run verify` before a change is published. Production builds are static; no server account or database is required. The deployment workflow verifies the public homepage and sitemap after publishing.

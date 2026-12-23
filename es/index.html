@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora balística de Iron Nest: herramienta no oficial</title>
+    <meta
+      name="description"
+      content="Calculadora balística no oficial para IRON NEST: Heavy Turret Simulator. Convierte azimut, distancia y cargas de pólvora en la elevación del cañón."
+    />
+    <link rel="canonical" href="https://ironnest.stevenacz.com/es/" />
+    <link rel="alternate" hreflang="en" href="https://ironnest.stevenacz.com/" />
+    <link rel="alternate" hreflang="es" href="https://ironnest.stevenacz.com/es/" />
+    <link rel="alternate" hreflang="x-default" href="https://ironnest.stevenacz.com/" />
+    <link rel="alternate" type="text/plain" href="/es/llms.txt" title="LLMs.txt" />
+    <meta name="theme-color" content="#221c15" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Calculadora balística de Iron Nest" />
+    <meta property="og:url" content="https://ironnest.stevenacz.com/es/" />
+    <meta
+      property="og:title"
+      content="Calculadora balística de Iron Nest: herramienta no oficial"
+    />
+    <meta
+      property="og:description"
+      content="De azimut, distancia y cargas de pólvora a la elevación del cañón, al instante. Tarjetas para dos cañones y todo por teclado. Herramienta de fans no oficial."
+    />
+    <meta property="og:image" content="https://ironnest.stevenacz.com/og-es-20261223.png" />
+    <meta
+      property="og:image:alt"
+      content="Calculadora del videojuego Iron Nest con tarjetas de disparo para dos cañones"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Calculadora balística de Iron Nest: herramienta no oficial"
+    />
+    <meta
+      name="twitter:description"
+      content="De azimut, distancia y cargas de pólvora a la elevación del cañón, al instante. Herramienta de fans no oficial para IRON NEST: Heavy Turret Simulator."
+    />
+    <meta name="twitter:image" content="https://ironnest.stevenacz.com/og-es-20261223.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/squada-one-400.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/courier-prime-400.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/courier-prime-700.woff2"
+      crossorigin
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://ironnest.stevenacz.com/es/#app",
+            "name": "Calculadora balística de Iron Nest",
+            "alternateName": [
+              "Iron Nest Fire Control Calculator",
+              "Iron Nest Ballistic Calculator"
+            ],
+            "url": "https://ironnest.stevenacz.com/es/",
+            "image": "https://ironnest.stevenacz.com/og-es-20261223.png",
+            "description": "Calculadora balística no oficial, hecha por fans, para IRON NEST: Heavy Turret Simulator. Convierte azimut, distancia y cargas de pólvora en la elevación del cañón, con tarjetas de disparo para dos cañones.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Cualquiera (navegador web)",
+            "browserRequirements": "Requiere JavaScript",
+            "inLanguage": "es",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Steven Coaila",
+              "url": "https://github.com/StevenACZ"
+            },
+            "sameAs": ["https://github.com/StevenACZ/iron-nest-calculator"],
+            "about": {
+              "@id": "https://ironnest.stevenacz.com/#game"
+            }
+          },
+          {
+            "@type": "VideoGame",
+            "@id": "https://ironnest.stevenacz.com/#game",
+            "name": "IRON NEST: Heavy Turret Simulator",
+            "url": "https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/",
+            "gamePlatform": "PC",
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Nick Nieuwoudt"
+              },
+              {
+                "@type": "Person",
+                "name": "Dominik Latos"
+              }
+            ],
+            "sameAs": [
+              "https://store.steampowered.com/app/2950790/IRON_NEST_Heavy_Turret_Simulator/",
+              "https://en.wikipedia.org/wiki/Iron_Nest",
+              "https://www.wikidata.org/wiki/Q140290636",
+              "https://iron-nest.fandom.com/"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ironnest.stevenacz.com/es/#faq",
+            "inLanguage": "es",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Cómo funciona la calculadora balística de Iron Nest?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Usa el modelo balístico del juego: la elevación en grados es la distancia en metros por 0.012 entre el número de cargas de pólvora, con un máximo de 60 grados. Cada carga añade 5 km de alcance, hasta 30 km con seis cargas. La herramienta siempre sugiere la carga más baja que llega al objetivo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es una herramienta oficial de IRON NEST?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Es una herramienta de fans gratuita y no oficial. No tiene afiliación ni respaldo de los desarrolladores de IRON NEST: Heavy Turret Simulator."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Es gratis y guarda mis datos?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí, es completamente gratis, sin cuentas y sin rastreo. Las tarjetas de disparo y el historial de tandas se guardan solo en tu navegador."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Está disponible en español?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Esta es la versión en español. El botón de idioma cambia al inglés y de vuelta sin borrar tus tarjetas de disparo."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <section class="site-about" id="about">
+      <!--about-->
+    </section>
+    <noscript>
+      <main>
+        <h1>Iron Nest: Calculadora Balística</h1>
+        <p>
+          Compañera gratuita y no oficial de IRON NEST: Heavy Turret Simulator. Calcula la elevación
+          del juego y ordena las tarjetas de disparo de dos cañones.
+        </p>
+        <p>Activa JavaScript para usar la calculadora. Tu historial se queda en tu navegador.</p>
+        <p>
+          <a href="https://github.com/StevenACZ/iron-nest-calculator"
+            >Código fuente e instrucciones</a
+          >
+        </p>
+        <p><a href="/" hreflang="en" lang="en">English version</a></p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

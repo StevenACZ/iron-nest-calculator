@@ -258,8 +258,3 @@ input {
 .site-about .ext-links a:hover {
   color: var(--brass-soft);
 }
-
-html[lang='es'] .site-about [data-lang='en'],
-html:not([lang='es']) .site-about [data-lang='es'] {
-  display: none;
-}

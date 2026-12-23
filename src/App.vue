@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import { cycleAssignMode, resetVolley, store, undoLastShot, type AssignMode } from './lib/store.ts'
-import { t, toggleLang } from './lib/i18n.ts'
+import { LANG_PATHS, lang, t, toggleLang } from './lib/i18n.ts'
 import CalculatorPanel from './components/CalculatorPanel.vue'
 import CannonColumn from './components/CannonColumn.vue'
 import HistoryPanel from './components/HistoryPanel.vue'
@@ -74,9 +74,16 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
               />
             </svg>
           </a>
-          <button type="button" class="lang-btn" @click="toggleLang">
+          <a
+            class="lang-btn"
+            :href="LANG_PATHS[lang === 'es' ? 'en' : 'es']"
+            :hreflang="lang === 'es' ? 'en' : 'es'"
+            :lang="lang === 'es' ? 'en' : 'es'"
+            @click.exact.prevent="toggleLang"
+            @keydown.space.prevent="toggleLang"
+          >
             {{ t('langLabel') }}
-          </button>
+          </a>
         </div>
       </div>
     </header>
@@ -220,7 +227,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.08em;
+  line-height: normal;
   padding: 0.3rem 0.55rem;
+  text-decoration: none;
   transition: border-color 0.2s ease;
 }
 

@@ -1,10 +1,22 @@
 import { defineConfig, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
+import { about } from './src/content/about.ts'
 
 const hash = async (source: string) => {
   const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(source))
   return `'sha256-${btoa(String.fromCharCode(...new Uint8Array(digest)))}'`
 }
+
+const aboutCopy = (): Plugin => ({
+  name: 'about-copy',
+  transformIndexHtml: {
+    order: 'pre',
+    handler(html) {
+      const lang = html.includes('<html lang="es">') ? 'es' : 'en'
+      return html.replace('<!--about-->', () => about[lang])
+    },
+  },
+})
 
 const contentSecurityPolicy = (): Plugin => ({
   name: 'content-security-policy',
@@ -35,5 +47,14 @@ const contentSecurityPolicy = (): Plugin => ({
 })
 
 export default defineConfig({
-  plugins: [vue(), contentSecurityPolicy()],
+  plugins: [vue(), aboutCopy(), contentSecurityPolicy()],
+  build: {
+    rolldownOptions: {
+      input: {
+        en: 'index.html',
+        es: 'es/index.html',
+        notFound: '404.html',
+      },
+    },
+  },
 })
